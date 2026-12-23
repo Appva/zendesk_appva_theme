@@ -180,7 +180,11 @@ feat(script): add auto focus to fields with errors
 
 We use [`husky`](https://github.com/typicode/husky) and [`commitlint`](https://github.com/conventional-changelog/commitlint) to validate messages when commiting.
 
-To release a new version of the theme, increase `version` in `manifest.json` by hand.
+The theme is connected to Zendesk with the [GitHub integration](https://support.zendesk.com/hc/en-us/articles/4408832476698). A merge to `master` does not deploy it. To release a new version:
+
+1. Increase `version` in `manifest.json` and merge to `master`.
+2. In Zendesk, go to Knowledge admin > Customize design.
+3. Open the options menu of the theme and select [Update from GitHub](https://support.zendesk.com/hc/en-us/articles/4408844123162).
 
 ## Commit types
 
